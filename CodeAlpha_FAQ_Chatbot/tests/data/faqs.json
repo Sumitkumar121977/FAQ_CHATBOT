@@ -1,0 +1,34 @@
+[
+  {
+    "question": "How can I apply for campus placements?",
+    "answer": "Register with your college placement cell, complete your student profile, and apply to eligible company drives before their deadlines."
+  },
+  {
+    "question": "What should I include in my resume?",
+    "answer": "Include your education, technical skills, projects, internships, achievements, and relevant links such as GitHub or LinkedIn. Keep it concise and proofread it."
+  },
+  {
+    "question": "How do I prepare for a coding interview?",
+    "answer": "Practice data structures and algorithms consistently. Focus on arrays, strings, linked lists, stacks, queues, trees, graphs, hashing, and dynamic programming. Explain your approach and complexity."
+  },
+  {
+    "question": "What is the eligibility criteria for a company drive?",
+    "answer": "Eligibility varies by company. Check the official job description for degree, graduation year, CGPA, backlog, and skill requirements."
+  },
+  {
+    "question": "How can I improve my aptitude skills?",
+    "answer": "Practice quantitative aptitude, logical reasoning, and verbal ability regularly. Review mistakes and time yourself during mock tests."
+  },
+  {
+    "question": "Where should I upload my coding projects?",
+    "answer": "Publish your projects in well-organized GitHub repositories. Add a README with the problem, features, setup steps, technologies, screenshots, and demo instructions."
+  },
+  {
+    "question": "How do I prepare for a technical interview?",
+    "answer": "Revise core subjects such as OOP, DBMS, operating systems, and computer networks. Be ready to explain every project and discuss your design decisions."
+  },
+  {
+    "question": "How can I contact the placement cell?",
+    "answer": "Use the official college placement-cell email or visit the placement office during its published working hours."
+  }
+]
